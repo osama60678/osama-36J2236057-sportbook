@@ -1,3 +1,4 @@
+
 import express from 'express';
 import cors from 'cors';
 import mongoose from 'mongoose';
@@ -36,8 +37,14 @@ const allowedOrigins = [
     'http://localhost:4000',
     'http://localhost:3000',
     'http://localhost:3004',
+
+    // Existing frontend URLs
     'https://sportbook-uzgb.onrender.com',
     'https://sportbook-client.onrender.com',
+
+    // Your actual deployed frontend
+    'https://hafidh-16j2133-sportbook.onrender.com',
+
     process.env.CLIENT_ORIGIN?.trim()
 ].filter(Boolean);
 
@@ -46,10 +53,23 @@ app.use(cors({
         if (!origin || allowedOrigins.includes(origin)) {
             return callback(null, true);
         }
+
+        console.log('Blocked CORS origin:', origin);
+
         return callback(new Error('Not allowed by CORS'));
     },
-    methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
-    allowedHeaders: ['Content-Type', 'Authorization']
+    methods: [
+        'GET',
+        'POST',
+        'PUT',
+        'PATCH',
+        'DELETE',
+        'OPTIONS'
+    ],
+    allowedHeaders: [
+        'Content-Type',
+        'Authorization'
+    ]
 }));
 
 // ==================== API PREFIX ====================
@@ -60,6 +80,7 @@ app.use((req, res, next) => {
     } else if (req.url.startsWith('/api/')) {
         req.url = req.url.slice(4);
     }
+
     next();
 });
 
@@ -101,8 +122,11 @@ installFacilities(app);
 app.get('/users', async (req, res) => {
     try {
         const users = await UserModel.find({}, '-password');
+
         res.send(users);
     } catch (error) {
+        console.error('Get users error:', error);
+
         res.status(500).send({
             message: 'Unable to get users'
         });
@@ -119,7 +143,7 @@ app.post('/login', async (req, res) => {
             typeof email !== 'string' ||
             typeof password !== 'string'
         ) {
-            return res.send({
+            return res.status(400).send({
                 message: 'Invalid credentials'
             });
         }
@@ -127,8 +151,8 @@ app.post('/login', async (req, res) => {
         const user = await UserModel.findOne({ email });
 
         if (!user) {
-            return res.send({
-                message: 'User not found'
+            return res.status(401).send({
+                message: 'Invalid credentials'
             });
         }
 
@@ -138,8 +162,8 @@ app.post('/login', async (req, res) => {
         );
 
         if (!match) {
-            return res.send({
-                message: 'Invalid Credentials'
+            return res.status(401).send({
+                message: 'Invalid credentials'
             });
         }
 
@@ -147,6 +171,7 @@ app.post('/login', async (req, res) => {
 
     } catch (error) {
         console.error('Login error:', error);
+
         res.status(500).send({
             message: 'Login failed'
         });
@@ -191,6 +216,7 @@ app.post('/register', validateRegistration, async (req, res) => {
 
     } catch (error) {
         console.error('Registration error:', error);
+
         res.status(500).send({
             message: 'Error in Registration'
         });
@@ -214,6 +240,8 @@ app.get('/getfacilities', async (req, res) => {
         res.send({ facilities });
 
     } catch (error) {
+        console.error('Get facilities error:', error);
+
         res.status(500).send({
             message: 'Unable to get facilities'
         });
@@ -243,6 +271,8 @@ app.get('/getBookings/:fid', async (req, res) => {
         });
 
     } catch (error) {
+        console.error('Get bookings error:', error);
+
         res.status(500).send({
             message: 'Unable to get bookings'
         });
@@ -253,6 +283,7 @@ app.get('/getBookings/:fid', async (req, res) => {
 
 const timeToMinutes = (time) => {
     const parts = time.split(':');
+
     return Number(parts[0]) * 60 + Number(parts[1]);
 };
 
@@ -291,7 +322,9 @@ app.post('/saveBooking', serial(async (req, res) => {
         }
 
         let start = timeToMinutes(startTime);
+
         const opening = timeToMinutes(facility.openingTime);
+
         let closing = timeToMinutes(facility.closingTime);
 
         if (closing < opening) {
@@ -391,6 +424,7 @@ app.post('/saveBooking', serial(async (req, res) => {
 
     } catch (error) {
         console.error('Booking error:', error);
+
         res.status(500).send({
             message: 'Unable to save booking'
         });
@@ -420,6 +454,8 @@ app.get('/getMyBookings/:email', async (req, res) => {
         res.send({ bookings });
 
     } catch (error) {
+        console.error('My bookings error:', error);
+
         res.status(500).send({
             message: 'Unable to get your bookings'
         });
@@ -472,6 +508,8 @@ app.put('/cancelBooking', serial(async (req, res) => {
         });
 
     } catch (error) {
+        console.error('Cancel booking error:', error);
+
         res.status(500).send({
             message: 'Unable to cancel booking'
         });
@@ -497,6 +535,8 @@ app.post('/checkEmail', async (req, res) => {
         });
 
     } catch (error) {
+        console.error('Check email error:', error);
+
         res.status(500).send({
             message: 'Unable to check email'
         });
@@ -541,6 +581,8 @@ app.put('/resetPassword', async (req, res) => {
         });
 
     } catch (error) {
+        console.error('Reset password error:', error);
+
         res.status(500).send({
             message: 'Unable to reset password'
         });
@@ -556,6 +598,22 @@ app.use((req, res) => {
     });
 });
 
+// ==================== ERROR HANDLER ====================
+
+app.use((error, req, res, next) => {
+    console.error('Server error:', error.message);
+
+    if (error.message === 'Not allowed by CORS') {
+        return res.status(403).send({
+            message: 'Origin not allowed by CORS'
+        });
+    }
+
+    res.status(500).send({
+        message: 'Internal server error'
+    });
+});
+
 // ==================== START SERVER ====================
 
 async function startServer() {
@@ -567,7 +625,7 @@ async function startServer() {
 
         if (!mongoURI) {
             throw new Error(
-                'MongoDB connection string is missing. Check server/.env'
+                'MongoDB connection string is missing. Check server environment variables.'
             );
         }
 
@@ -585,6 +643,7 @@ async function startServer() {
 
     } catch (error) {
         console.error('Startup failed:', error.message);
+
         process.exit(1);
     }
 }
