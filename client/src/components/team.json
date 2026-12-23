@@ -1,0 +1,48 @@
+{
+  "members": [
+    {
+      "name": "Hafidh Abdullah Albusais",
+      "role": "Proposed responsibility: React UI, facility search, location services and component tests.",
+      "aiPercent": "[Enter personal estimate]",
+      "aiUse": "[Describe actual tools and tasks]"
+    },
+    {
+      "name": "Osama Salim Alabdli",
+      "role": "Proposed responsibility: Express API, MongoDB, booking rules and deployment.",
+      "aiPercent": "[Enter personal estimate]",
+      "aiUse": "[Describe actual tools and tasks]"
+    }
+  ],
+  "figma": "https://www.figma.com/design/7Xbf9KCT075e1GptOsE8Xf/Untitled",
+  "github": "",
+  "live": "",
+  "tools": [
+    {
+      "name": "OpenAI ChatGPT / Codex",
+      "purpose": "React administration screens, Express and MongoDB integration, application review, test design and documentation."
+    },
+    {
+      "name": "Figma",
+      "purpose": "Screen layouts, prototypes and exported visual assets."
+    }
+  ],
+  "references": {
+    "React": "https://react.dev/",
+    "React Router": "https://reactrouter.com/",
+    "Redux Toolkit": "https://redux-toolkit.js.org/",
+    "Bootstrap": "https://getbootstrap.com/",
+    "Reactstrap": "https://reactstrap.github.io/",
+    "Formik": "https://formik.org/",
+    "Yup": "https://github.com/jquense/yup",
+    "Axios": "https://axios-http.com/",
+    "Node.js": "https://nodejs.org/",
+    "Express": "https://expressjs.com/",
+    "MongoDB": "https://www.mongodb.com/docs/",
+    "Mongoose": "https://mongoosejs.com/",
+    "Geolocation API": "https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API",
+    "Vitest": "https://vitest.dev/",
+    "React Testing Library": "https://testing-library.com/docs/react-testing-library/intro/",
+    "Docker": "https://docs.docker.com/",
+    "Vite": "https://vite.dev/"
+  }
+}

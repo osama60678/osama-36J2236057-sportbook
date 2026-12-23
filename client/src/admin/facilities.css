@@ -1,0 +1,57 @@
+.sportAdmin.facilityShell{min-width:0;height:auto}
+.facilityShell .sb12{min-height:calc(100vh - 68px)}
+.facilityShell .sb11,.facilityShell .sb19{overflow:visible}
+.facilityShell .sb12 img{width:16px;height:16px}
+.facilityShell .sb2 img{width:27px;height:27px}
+.facilityShell .sb12 a:hover{background:#163d4e}
+.fm{font:14px/1.5 Inter,Arial,sans-serif;color:#101c2c}
+.fm h1,.fm h2{font:700 28px/1.4 Inter,Arial,sans-serif;letter-spacing:0;color:#101c2c}
+.fm h2{font-size:18px}
+.fm p,.fm small{color:#68727d;overflow-wrap:anywhere}
+.fm header p{margin-top:5px}
+.fm small{font-size:12px}
+.fm section,.fm form,.fmStack,.fmGrid,.fmPair,.fm label{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;min-width:0;width:100%}
+.fm form,.fmStack{gap:24px}
+.fm section{background:white;border:1px solid #e4e8ec;border-radius:8px;padding:24px}
+.fm .fmGrid{grid-template-columns:minmax(0,1.93fr) minmax(310px,1fr);align-items:start;gap:24px}
+.fm .fmPair{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.fm label{font-size:13px;font-weight:600;gap:6px}
+.fm .fmBtn,.fm select,.fm input,.fm textarea{background:#fff;border:1px solid #dce3e9;border-radius:5px;padding:10px 12px;font:400 14px/1.5 Inter,Arial,sans-serif;color:#101c2c;min-width:0;max-width:100%}
+.fm select,.fm .fmBtn{font-size:13px;font-weight:600}
+.fm .fmBtn,.fmRow,.fm footer,.fmNotice,.fmActions,.fmTabs,.fm .fmCheck{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.fm .fmBtn{gap:8px;padding:9px 16px}
+.fm .fmBtn:hover,.fm button:hover{filter:brightness(.96);text-decoration:none}
+.fm button:disabled{opacity:.55;cursor:default}
+.fm .green{background:#009e5c;border-color:#009e5c;color:white}
+.fm .red{color:#b32339}
+.fm .danger{background:#b32339;color:white}
+.fm .fmActive,.fm .fmStack a{color:#008a52}
+.fm .fmInactive{color:#8f5520}
+.fm .fmCheck{width:auto;gap:7px;font-weight:400}
+.fm .fmCheck input{appearance:none;padding:0;width:16px;height:16px;border-radius:3px;border-color:#8793a2}
+.fm .fmCheck input:checked{background:#00a460 url('./images/bf3f09a9b22fbd50.svg') center no-repeat;border-color:#00a460}
+.fmSearch{position:relative}
+.fmSearch img{position:absolute;left:12px;top:14px}
+.fmSearch input{width:100%;padding-left:36px}
+.fmTabs{width:100%;background:white;gap:0}
+.fmTabs button{flex:1;padding:12px;border-bottom:2px solid #e4e8ec;color:#68727d;font-size:13px}
+.fmTabs [aria-pressed=true]{border-color:#00a460;color:#008a52;font-weight:600}
+.fmScroll{overflow:auto}
+.fm table{width:100%;font-size:13px;min-width:730px;text-align:left}
+.fm th,.fm td{padding:16px 12px;border-bottom:1px solid #e4e8ec;overflow-wrap:anywhere;max-width:265px}
+.fm th{background:#f7f8fa;color:#68727d;padding-block:10px}
+.fmActions{gap:10px}
+.fmActions button:hover,.fmActions a:hover{text-decoration:underline;color:#008a52}
+.fm footer,.fmNotice{justify-content:space-between;font-size:13px}
+.fmNotice{background:#e6f5fa;padding:12px 16px;width:100%;border-radius:6px}
+.fm dialog{margin:auto;width:min(460px,90vw);border-radius:10px;color:#101c2c}
+.fm dialog::backdrop{background:#071d3266}
+.fm .fmDrop{padding:22px 10px;border:1px dashed #ccd6df;border-radius:5px;justify-items:center;text-align:center;cursor:pointer;position:relative;font-weight:400}
+.fmDrop input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer}
+.fmDrop:focus-within{outline:2px solid #008a52}
+.fmCover,.fmMap img:first-child{width:100%;aspect-ratio:2;object-fit:cover;border-radius:6px}
+.fmMap{position:relative;display:grid;gap:6px}
+.fmMap img:first-child{aspect-ratio:1.42}
+.fmMap img:nth-child(2){position:absolute;left:30%;top:34%}
+@media(max-width:1050px){.fm .fmGrid{grid-template-columns:minmax(0,1fr)}.facilityShell .sb6{display:none}}
+@media(max-width:760px){.facilityShell .sb11{flex-direction:column}.facilityShell .sb12{width:100%;min-height:0;flex-flow:row wrap;gap:4px;padding:8px}.facilityShell .sb12 a{width:auto;padding:9px}.facilityShell .sb12 p{padding:8px}.facilityShell .sb19{width:100%;padding:16px;gap:16px}.fm section{padding:16px}.fm .fmPair{grid-template-columns:minmax(0,1fr)}.fmTabs button{font-size:11px;padding:8px 3px}}

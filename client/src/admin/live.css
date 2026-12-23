@@ -1,0 +1,25 @@
+.sportAdmin .live {color:#101c2c;font-size:14px;overflow:visible}
+.live fieldset,.live section,.live .notice {width:100%;display:grid;gap:16px;min-width:0;grid-template-columns:minmax(0,1fr)}
+.live fieldset {gap:26px}
+.live h1,.live h2 {font:700 28px/1.3 Inter,Arial,sans-serif;color:#101c2c;letter-spacing:normal;margin-bottom:6px}
+.live h2 {font-size:18px}
+.live p,.live small {color:#68727d}
+.live section,.live .action,.live button,.live select,.live input {background:white;border:1px solid #e4e8ec;border-radius:6px;padding:10px 14px}
+.live section {padding:24px;border-radius:8px;overflow:auto;overflow-wrap:anywhere}
+.live .bar,.live .liveTabs {display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.live .metrics {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.live .metrics strong {font-size:25px}
+.live .metrics img {margin-right:8px}
+.live table {width:100%;font-size:13px;text-align:left}
+.live td,.live th {padding:14px 12px;border-bottom:1px solid #e4e8ec}
+.live th {background:#f7f8fa;color:#68727d}
+.live .Confirmed,.live .Completed,.live a {color:#008a52}
+.live .Cancelled,.live .danger {color:#ad1426}
+.live .primary {background:#008a52;color:white;border-color:#008a52}
+.live .notice {background:#e4f3fc;padding:16px;border-radius:6px;display:flex;align-items:center;justify-content:space-between}
+.live .liveTabs {border-bottom:1px solid #e4e8ec}
+.live .liveTabs button {background:none;border:0;border-radius:0}
+.live button.activeTab {color:#008a52;border-bottom:2px solid #008a52}
+.live td button {padding:6px 10px}
+.live button:disabled {opacity:.6}
+.live .Pending {color:#905705}

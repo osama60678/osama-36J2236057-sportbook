@@ -1,0 +1,145 @@
+.sportAdmin, .sportAdmin * { box-sizing:border-box; border:0 solid transparent; margin:0; padding:0; }
+.sportAdmin {font:14px/1.5 Inter,Arial,sans-serif; letter-spacing:normal; min-width:1200px; min-height:100vh; color:#101c2c; text-align:left; color-scheme:light}
+.sportAdmin a,.sportAdmin button {color:inherit; text-decoration:none; background:none; font:inherit; cursor:pointer}
+.sportAdmin a:hover,.sportAdmin button:hover {text-decoration:underline}
+.sportAdmin input {font-size:14px; color:#101c2c}
+.sportAdmin [role=alert]{color:#ad1426}
+.sportAdmin.sb0 { background:#f7f8fa;align-content:stretch;display:flex;flex-direction:column;align-items:flex-start;position:relative;width:100%;height:100% }
+.sportAdmin .sb1 { background:#071d32;align-content:stretch;display:flex;gap:32px;height:68px;align-items:center;overflow:clip;padding-inline:32px;position:relative;flex-shrink:0;width:100% }
+.sportAdmin .sb2 { align-content:stretch;display:flex;gap:4px;align-items:center;overflow:clip;position:relative;flex-shrink:0 }
+.sportAdmin .sb3 { position:relative;flex-shrink:0;width:27px;height:27px }
+.sportAdmin .sb4 { position:absolute;display:block;inset:0;max-width:none;width:100%;height:100% }
+.sportAdmin .sb5 { word-break:break-word;font-weight:700;line-height:normal;position:relative;flex-shrink:0;font-size:19px;color:white;white-space:nowrap }
+.sportAdmin .sb6 { word-break:break-word;align-content:stretch;display:flex;font-weight:400;gap:26px;align-items:flex-start;line-height:normal;overflow:clip;position:relative;flex-shrink:0;font-size:13px;white-space:nowrap }
+.sportAdmin .sb7 { position:relative;flex-shrink:0;color:#00a460 }
+.sportAdmin .sb8 { position:relative;flex-shrink:0;color:white }
+.sportAdmin .sb9 { align-content:stretch;display:flex;flex:1 0 0;align-items:center;justify-content:flex-end;min-width:1px;overflow:clip;position:relative }
+.sportAdmin .sb10 { word-break:break-word;font-weight:400;line-height:normal;position:relative;flex-shrink:0;font-size:13px;color:white;white-space:pre }
+.sportAdmin .sb11 { align-content:stretch;display:flex;align-items:flex-start;overflow:clip;position:relative;flex-shrink:0;width:100% }
+.sportAdmin .sb12 { background:#0a293d;align-content:stretch;display:flex;flex-direction:column;gap:12px;align-items:flex-start;min-height:956px;overflow:clip;padding:20px;position:relative;align-self:stretch;flex-shrink:0;width:210px }
+.sportAdmin .sb13 { background:#163d4e;align-content:stretch;display:flex;gap:10px;align-items:flex-start;overflow:clip;padding:12px;position:relative;border-radius:5px;flex-shrink:0;width:100% }
+.sportAdmin .sb14 { position:relative;flex-shrink:0;width:16px;height:16px }
+.sportAdmin .sb15 { word-break:break-word;font-weight:400;line-height:normal;position:relative;flex-shrink:0;font-size:13px;color:white;white-space:nowrap }
+.sportAdmin .sb16 { background:#0a293d;align-content:stretch;display:flex;gap:10px;align-items:flex-start;overflow:clip;padding:12px;position:relative;border-radius:5px;flex-shrink:0;width:100% }
+.sportAdmin .sb17 { word-break:break-word;font-weight:400;line-height:normal;position:relative;flex-shrink:0;font-size:13px;text-align:left;color:white;white-space:nowrap }
+.sportAdmin .sb18 { word-break:break-word;font-weight:400;line-height:1.5;position:relative;flex-shrink:0;color:#b4c9d5;font-size:12px;width:100% }
+.sportAdmin .sb19 { align-content:stretch;display:flex;flex:1 0 0;flex-direction:column;gap:28px;align-items:flex-start;min-width:1px;overflow:clip;padding:32px;position:relative }
+.sportAdmin .sb20 { align-content:stretch;display:flex;align-items:center;overflow:clip;position:relative;flex-shrink:0;width:100% }
+.sportAdmin .sb21 { word-break:break-word;align-content:stretch;display:flex;flex:1 0 0;flex-direction:column;gap:4px;align-items:flex-start;line-height:1.5;min-width:1px;overflow:clip;position:relative }
+.sportAdmin .sb22 { font-weight:700;position:relative;flex-shrink:0;color:#101c2c;font-size:28px;width:100% }
+.sportAdmin .sb23 { font-weight:400;position:relative;flex-shrink:0;color:#68727d;font-size:14px;width:100% }
+.sportAdmin .sb24 { word-break:break-word;font-weight:400;line-height:1.5;position:relative;flex-shrink:0;color:#68727d;font-size:12px;width:100% }
+.sportAdmin .sb25 { align-content:flex-start;display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;overflow:clip;position:relative;flex-shrink:0;width:100% }
+.sportAdmin .sb26 { align-content:stretch;display:flex;flex:1 0 0;flex-direction:column;align-items:flex-start;min-width:1px;overflow:clip;position:relative }
+.sportAdmin .sb27 { background:white;border-width:1px;border-color:#e4e8ec;align-content:stretch;display:flex;flex-direction:column;gap:10px;align-items:flex-start;overflow:clip;padding:20px;position:relative;border-radius:8px;flex-shrink:0;width:100% }
+.sportAdmin .sb28 { align-content:stretch;display:flex;gap:10px;align-items:flex-start;overflow:clip;position:relative;flex-shrink:0;width:100% }
+.sportAdmin .sb29 { position:relative;flex-shrink:0;width:22px;height:22px }
+.sportAdmin .sb30 { word-break:break-word;flex:1 0 0;font-weight:400;line-height:1.5;min-width:1px;position:relative;color:#68727d;font-size:12px }
+.sportAdmin .sb31 { word-break:break-word;font-weight:700;line-height:1.5;position:relative;flex-shrink:0;color:#101c2c;font-size:26px;width:100% }
+.sportAdmin .sb32 { background:white;border-width:1px;border-color:#e4e8ec;align-content:stretch;display:flex;flex-direction:column;gap:20px;align-items:flex-start;overflow:clip;padding:24px;position:relative;border-radius:8px;flex-shrink:0;width:100% }
+.sportAdmin .sb33 { word-break:break-word;font-weight:700;line-height:1.5;position:relative;flex-shrink:0;color:#101c2c;font-size:18px;width:100% }
+.sportAdmin .sb34 { word-break:break-word;align-content:stretch;display:flex;flex-direction:column;align-items:flex-start;overflow:clip;position:relative;flex-shrink:0;font-size:12px;width:100% }
+.sportAdmin .sb35 { background:#f7f8fa;align-content:stretch;display:flex;font-weight:600;gap:12px;align-items:flex-start;line-height:normal;overflow:clip;padding:12px;position:relative;flex-shrink:0;color:#68727d;width:100% }
+.sportAdmin .sb36 { flex:1 0 0;min-width:1px;position:relative }
+.sportAdmin .sb37 { border-color:#e4e8ec;border-bottom-width:1px;align-content:stretch;display:flex;font-weight:400;gap:12px;align-items:flex-start;overflow:clip;padding-inline:12px;padding-block:18px;position:relative;flex-shrink:0;width:100% }
+.sportAdmin .sb38 { flex:1 0 0;line-height:1.5;min-width:1px;position:relative;color:#101c2c }
+.sportAdmin .sb39 { flex:1 0 0;line-height:0;min-width:1px;position:relative;color:#101c2c }
+.sportAdmin .sb40 { line-height:1.5 }
+.sportAdmin .sb41 { flex:1 0 0;line-height:1.5;min-width:1px;position:relative;color:#008a52 }
+.sportAdmin .sb42 { border-color:#e4e8ec;border-bottom-width:1px;align-content:stretch;display:flex;font-weight:400;gap:12px;align-items:flex-start;overflow:clip;padding-inline:12px;padding-block:18px;position:relative;flex-shrink:0;color:#101c2c;width:100% }
+.sportAdmin .sb43 { flex:1 0 0;line-height:1.5;min-width:1px;position:relative }
+.sportAdmin .sb44 { flex:1 0 0;line-height:0;min-width:1px;position:relative }
+.sportAdmin .sb45 { align-content:flex-start;display:flex;flex-wrap:wrap;gap:12px;align-items:flex-start;overflow:clip;position:relative;flex-shrink:0;width:100% }
+.sportAdmin .sb46 { background:white;border-width:1px;border-color:#e4e8ec;align-content:stretch;display:flex;align-items:center;justify-content:center;overflow:clip;padding-inline:16px;padding-block:11px;position:relative;border-radius:5px;flex-shrink:0 }
+.sportAdmin .sb47 { word-break:break-word;font-weight:600;line-height:normal;position:relative;flex-shrink:0;color:#101c2c;font-size:13px;white-space:nowrap }
+.sportAdmin .sb48 { background:#00a460;border-width:1px;border-color:#00a460;align-content:stretch;display:flex;gap:8px;align-items:center;justify-content:center;overflow:clip;padding-inline:16px;padding-block:11px;position:relative;border-radius:5px;flex-shrink:0 }
+.sportAdmin .sb49 { word-break:break-word;font-weight:600;line-height:normal;position:relative;flex-shrink:0;font-size:13px;color:white;white-space:nowrap }
+.sportAdmin .sb50 { background:white;border-width:1px;border-color:#e4e8ec;align-content:stretch;display:flex;gap:8px;align-items:center;justify-content:center;overflow:clip;padding-inline:16px;padding-block:11px;position:relative;border-radius:5px;flex-shrink:0 }
+.sportAdmin .sb51 { word-break:break-word;background:#e6f3fc;align-content:stretch;display:flex;flex-direction:column;gap:4px;align-items:flex-start;line-height:1.5;overflow:clip;padding:16px;position:relative;border-radius:5px;flex-shrink:0;width:100% }
+.sportAdmin .sb52 { font-weight:700;position:relative;flex-shrink:0;color:#2989cf;font-size:14px;width:100% }
+.sportAdmin .sb53 { font-weight:400;position:relative;flex-shrink:0;color:#101c2c;font-size:13px;width:100% }
+.sportAdmin .sb54 { background:#071d32;align-content:stretch;display:flex;height:68px;align-items:center;overflow:clip;padding-inline:32px;position:relative;flex-shrink:0;width:100% }
+.sportAdmin .sb55 { align-content:stretch;display:flex;flex:1 0 0;flex-direction:column;align-items:flex-start;min-width:1px;overflow:clip;padding:32px;position:relative }
+.sportAdmin .sb56 { align-content:stretch;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:700px;overflow:clip;position:relative;flex-shrink:0;width:100% }
+.sportAdmin .sb57 { align-content:stretch;display:flex;gap:40px;align-items:center;overflow:clip;position:relative;flex-shrink:0;width:1050px }
+.sportAdmin .sb58 { align-content:stretch;display:flex;flex-direction:column;gap:22px;align-items:flex-start;overflow:clip;position:relative;flex-shrink:0;width:500px }
+.sportAdmin .sb59 { height:400px;position:relative;border-radius:5px;flex-shrink:0;width:100% }
+.sportAdmin .sb60 { position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;border-radius:5px;width:100%;height:100% }
+.sportAdmin .sb61 { background:white;border-width:1px;border-color:#e4e8ec;align-content:stretch;display:flex;flex:1 0 0;flex-direction:column;gap:20px;align-items:flex-start;min-width:1px;overflow:clip;padding:24px;position:relative;border-radius:8px }
+.sportAdmin .sb62 { word-break:break-word;font-weight:700;line-height:1.5;min-width:100%;position:relative;flex-shrink:0;color:#101c2c;font-size:18px;width:min-content }
+.sportAdmin .sb63 { word-break:break-word;font-weight:400;line-height:1.5;min-width:100%;position:relative;flex-shrink:0;color:#68727d;font-size:14px;width:min-content }
+.sportAdmin .sb64 { background:white;border-color:#e4e8ec;border-bottom-width:1px;align-content:stretch;display:flex;align-items:flex-start;overflow:clip;position:relative;flex-shrink:0;width:100% }
+.sportAdmin .sb65 { border-color:#00a460;border-bottom-width:2px;align-content:stretch;display:flex;flex:1 0 0;flex-direction:column;align-items:center;min-width:1px;overflow:clip;padding-inline:4px;padding-block:14px;position:relative }
+.sportAdmin .sb66 { word-break:break-word;font-weight:600;line-height:normal;position:relative;flex-shrink:0;color:#008a52;font-size:12px;white-space:nowrap }
+.sportAdmin .sb67 { border-color:#e4e8ec;align-content:stretch;display:flex;flex:1 0 0;flex-direction:column;align-items:center;min-width:1px;overflow:clip;padding-inline:4px;padding-block:14px;position:relative }
+.sportAdmin .sb68 { word-break:break-word;font-weight:400;line-height:normal;position:relative;flex-shrink:0;color:#68727d;font-size:12px;white-space:nowrap }
+.sportAdmin .sb69 { align-content:stretch;display:flex;flex-direction:column;gap:7px;align-items:flex-start;overflow:clip;position:relative;flex-shrink:0;width:100% }
+.sportAdmin .sb70 { word-break:break-word;font-weight:700;line-height:1.5;position:relative;flex-shrink:0;color:#101c2c;font-size:13px;width:100% }
+.sportAdmin .sb71 { background:white;border-width:1px;border-color:#e4e8ec;align-content:stretch;display:flex;height:44px;align-items:center;min-height:44px;padding-inline:12px;padding-block:11px;position:relative;border-radius:5px;flex-shrink:0;width:100% }
+.sportAdmin .sb72 { background:white;border-width:1px;border-color:#e4e8ec;align-content:stretch;display:flex;gap:8px;align-items:center;min-height:44px;overflow:clip;padding-inline:12px;padding-block:11px;position:relative;border-radius:5px;flex-shrink:0;width:100% }
+.sportAdmin .sb73 { word-break:break-word;flex:1 0 0;font-weight:400;line-height:1.5;min-width:1px;position:relative;color:#68727d;font-size:14px;white-space:pre-wrap }
+.sportAdmin .sb74 { align-content:stretch;display:flex;gap:9px;align-items:center;overflow:clip;position:relative;flex-shrink:0 }
+.sportAdmin .sb75 { background:white;border-width:1px;border-color:#68727d;position:relative;border-radius:3px;flex-shrink:0;width:16px;height:16px }
+.sportAdmin .sb76 { word-break:break-word;font-weight:400;line-height:normal;position:relative;flex-shrink:0;color:#101c2c;font-size:13px;white-space:nowrap }
+.sportAdmin .sb77 { word-break:break-word;font-weight:400;line-height:1.5;position:relative;flex-shrink:0;color:#008a52;font-size:13px;white-space:nowrap }
+.sportAdmin .sb78 { background:#00a460;border-width:1px;border-color:#00a460;align-content:stretch;display:flex;align-items:center;justify-content:center;overflow:clip;padding-inline:16px;padding-block:11px;position:relative;border-radius:5px;flex-shrink:0 }
+.sportAdmin .sb79 { word-break:break-word;font-weight:600;line-height:normal;position:relative;flex-shrink:0;font-size:13px;text-align:left;color:white;white-space:nowrap }
+.sportAdmin .sb80 { word-break:break-word;font-weight:400;line-height:1.5;min-width:100%;position:relative;flex-shrink:0;color:#68727d;font-size:12px;width:min-content }
+.sportAdmin .sb81 { word-break:break-word;border-color:#e4e8ec;border-top-width:1px;align-content:flex-start;display:flex;flex-wrap:wrap;font-weight:400;gap:20px;align-items:flex-start;line-height:normal;overflow:clip;padding-inline:32px;padding-block:24px;position:relative;flex-shrink:0;color:#68727d;font-size:12px;width:100% }
+.sportAdmin .sb82 { position:relative;flex-shrink:0;white-space:nowrap }
+.sportAdmin .sb83 { position:relative;flex-shrink:0;white-space:pre }
+.sportAdmin .sb84 { word-break:break-word;align-content:stretch;display:flex;font-weight:400;gap:26px;align-items:flex-start;line-height:normal;overflow:clip;position:relative;flex-shrink:0;font-size:13px;color:white;white-space:nowrap }
+.sportAdmin .sb85 { position:relative;flex-shrink:0 }
+.sportAdmin .sb86 { align-content:stretch;display:flex;gap:16px;align-items:flex-start;overflow:clip;position:relative;flex-shrink:0;width:100% }
+.sportAdmin .sb87 { align-content:stretch;display:flex;flex:1 0 0;flex-direction:column;gap:7px;align-items:flex-start;min-width:1px;overflow:clip;position:relative }
+.sportAdmin .sb88 { background:white;border-width:1px;border-color:#e4e8ec;align-content:stretch;display:flex;align-items:center;min-height:44px;overflow:clip;padding-inline:12px;padding-block:11px;position:relative;border-radius:5px;flex-shrink:0;width:100% }
+.sportAdmin .sb89 { word-break:break-word;flex:1 0 0;font-weight:400;line-height:1.5;min-width:1px;position:relative;color:#68727d;font-size:14px }
+.sportAdmin .sb90 { word-break:break-word;align-content:flex-start;display:flex;flex-wrap:wrap;gap:8px;align-items:flex-start;line-height:normal;overflow:clip;position:relative;flex-shrink:0;width:100%;white-space:nowrap }
+.sportAdmin .sb91 { background:#e4e8ec;align-content:stretch;display:flex;flex:1 0 0;flex-direction:column;gap:4px;align-items:center;min-width:1px;overflow:clip;padding:12px;position:relative;border-radius:5px }
+.sportAdmin .sb92 { font-weight:600;position:relative;flex-shrink:0;color:#101c2c;font-size:20px }
+.sportAdmin .sb93 { font-weight:400;position:relative;flex-shrink:0;color:#68727d;font-size:11px }
+.sportAdmin .sb94 { background:white;align-content:stretch;display:flex;flex:1 0 0;flex-direction:column;gap:4px;align-items:center;min-width:1px;overflow:clip;padding:12px;position:relative;border-radius:5px }
+.sportAdmin .sb95 { background:#00a460;align-content:stretch;display:flex;flex:1 0 0;flex-direction:column;gap:4px;align-items:center;min-width:1px;overflow:clip;padding:12px;position:relative;border-radius:5px;color:white }
+.sportAdmin .sb96 { font-weight:600;position:relative;flex-shrink:0;font-size:20px }
+.sportAdmin .sb97 { font-weight:400;position:relative;flex-shrink:0;font-size:11px }
+.sportAdmin .sb98 { align-content:stretch;display:flex;gap:24px;align-items:flex-start;overflow:clip;position:relative;flex-shrink:0;width:100% }
+.sportAdmin .sb99 { align-content:flex-start;display:flex;flex-wrap:wrap;gap:8px;align-items:flex-start;overflow:clip;position:relative;flex-shrink:0;width:100% }
+.sportAdmin .sb100 { background:#dcf4e9;align-content:stretch;display:flex;align-items:flex-start;overflow:clip;padding-inline:9px;padding-block:4px;position:relative;border-radius:100px;flex-shrink:0 }
+.sportAdmin .sb101 { word-break:break-word;font-weight:500;line-height:normal;position:relative;flex-shrink:0;color:#008a52;font-size:12px;white-space:nowrap }
+.sportAdmin .sb102 { background:#e6f3fc;align-content:stretch;display:flex;align-items:flex-start;overflow:clip;padding-inline:9px;padding-block:4px;position:relative;border-radius:100px;flex-shrink:0 }
+.sportAdmin .sb103 { word-break:break-word;font-weight:500;line-height:normal;position:relative;flex-shrink:0;color:#2989cf;font-size:12px;white-space:nowrap }
+.sportAdmin .sb104 { background:#f7f8fa;align-content:stretch;display:flex;align-items:flex-start;overflow:clip;padding-inline:9px;padding-block:4px;position:relative;border-radius:100px;flex-shrink:0 }
+.sportAdmin .sb105 { word-break:break-word;font-weight:500;line-height:normal;position:relative;flex-shrink:0;color:#68727d;font-size:12px;white-space:nowrap }
+.sportAdmin .sb106 { background:#f7f8fa;align-content:stretch;display:flex;flex-direction:column;gap:8px;align-items:flex-start;overflow:clip;padding:16px;position:relative;border-radius:5px;flex-shrink:0;width:100% }
+.sportAdmin .sb107 { word-break:break-word;flex:1 0 0;font-weight:700;line-height:1.5;min-width:1px;position:relative;color:#101c2c;font-size:13px }
+.sportAdmin .sb108 { word-break:break-word;font-weight:400;line-height:1.5;position:relative;flex-shrink:0;color:#008a52;font-size:12px;width:100% }
+.sportAdmin .sb109 { background:#dcf4e9;align-content:stretch;display:flex;flex-direction:column;gap:8px;align-items:flex-start;overflow:clip;padding:16px;position:relative;border-radius:5px;flex-shrink:0;width:100% }
+.sportAdmin .sb110 { background:#e6f3fc;align-content:stretch;display:flex;flex-direction:column;gap:8px;align-items:flex-start;overflow:clip;padding:16px;position:relative;border-radius:5px;flex-shrink:0;width:100% }
+.sportAdmin .sb111 { align-content:stretch;display:flex;flex-direction:column;gap:24px;align-items:flex-start;overflow:clip;position:relative;flex-shrink:0;width:360px }
+.sportAdmin .sb112 { word-break:break-word;background:#fff0f1;align-content:stretch;display:flex;flex-direction:column;gap:4px;align-items:flex-start;line-height:1.5;overflow:clip;padding:16px;position:relative;border-radius:5px;flex-shrink:0;width:100% }
+.sportAdmin .sb113 { font-weight:700;position:relative;flex-shrink:0;color:#e2535c;font-size:14px;width:100% }
+.sportAdmin .sb114 { word-break:break-word;font-weight:400;line-height:1.5;position:relative;flex-shrink:0;color:#101c2c;font-size:14px;width:100% }
+.sportAdmin .sb115 { background:#fff0f1;border-width:1px;border-color:#e2535c;align-content:stretch;display:flex;align-items:center;justify-content:center;overflow:clip;padding-inline:16px;padding-block:11px;position:relative;border-radius:5px;flex-shrink:0 }
+.sportAdmin .sb116 { word-break:break-word;font-weight:600;line-height:normal;position:relative;flex-shrink:0;color:#e2535c;font-size:13px;white-space:nowrap }
+.sportAdmin .sb117 { word-break:break-word;background:white;border-width:1px;border-color:#e4e8ec;align-content:stretch;display:flex;flex-direction:column;gap:20px;align-items:flex-start;overflow:clip;padding:24px;position:relative;border-radius:8px;flex-shrink:0;width:100% }
+.sportAdmin .sb118 { font-weight:700;line-height:1.5;position:relative;flex-shrink:0;color:#101c2c;font-size:18px;width:100% }
+.sportAdmin .sb119 { align-content:stretch;display:flex;flex-direction:column;align-items:flex-start;overflow:clip;position:relative;flex-shrink:0;font-size:12px;width:100% }
+.sportAdmin .sb120 { flex:1 0 0;line-height:1.5;min-width:1px;position:relative;color:#e2535c }
+.sportAdmin .sb121 { font-weight:400;line-height:1.5;position:relative;flex-shrink:0;color:#68727d;font-size:12px;width:100% }
+.sportAdmin .sb122 { word-break:break-word;font-weight:400;line-height:1.5;min-width:100%;position:relative;flex-shrink:0;color:#101c2c;font-size:14px;width:min-content }
+.sportAdmin .sb123 { word-break:break-word;align-content:stretch;display:flex;gap:12px;align-items:flex-start;overflow:clip;position:relative;flex-shrink:0;font-size:14px;width:100% }
+.sportAdmin .sb124 { flex:1 0 0;font-weight:400;line-height:1.5;min-width:1px;position:relative;color:#68727d }
+.sportAdmin .sb125 { font-weight:500;line-height:normal;position:relative;flex-shrink:0;color:#101c2c;white-space:nowrap }
+.sportAdmin .sb126 { word-break:break-word;align-content:stretch;display:flex;font-weight:700;gap:12px;align-items:flex-start;overflow:clip;position:relative;flex-shrink:0;color:#008a52;width:100% }
+.sportAdmin .sb127 { flex:1 0 0;line-height:1.5;min-width:1px;position:relative;font-size:17px }
+.sportAdmin .sb128 { line-height:normal;position:relative;flex-shrink:0;font-size:20px;white-space:nowrap }
+.sportAdmin .sb129 { align-content:stretch;display:flex;flex-direction:column;gap:24px;align-items:flex-start;overflow:clip;position:relative;flex-shrink:0;width:380px }
+.sportAdmin .sb130 { word-break:break-word;background:#fff4d9;align-content:stretch;display:flex;flex-direction:column;gap:4px;align-items:flex-start;line-height:1.5;overflow:clip;padding:16px;position:relative;border-radius:5px;flex-shrink:0;width:100% }
+.sportAdmin .sb131 { font-weight:700;position:relative;flex-shrink:0;color:#eaa324;font-size:14px;width:100% }
+.sportAdmin .sb132 { align-content:stretch;display:flex;flex-direction:column;gap:20px;align-items:flex-start;overflow:clip;position:relative;flex-shrink:0;width:100% }
+.sportAdmin .sb133 { font-weight:700;position:relative;flex-shrink:0;color:#101c2c;font-size:16px;width:100% }
+.sportAdmin .sb134 { font-weight:400;position:relative;flex-shrink:0;color:#68727d;font-size:12px;width:100% }
+.sportAdmin .sb135 { background:#fff4d9;align-content:stretch;display:flex;align-items:flex-start;overflow:clip;padding-inline:9px;padding-block:4px;position:relative;border-radius:100px;flex-shrink:0 }
+.sportAdmin .sb136 { word-break:break-word;font-weight:500;line-height:normal;position:relative;flex-shrink:0;color:#eaa324;font-size:12px;white-space:nowrap }
+.sportAdmin .sb137 { word-break:break-word;font-weight:400;line-height:normal;position:relative;flex-shrink:0;color:#eaa324;font-size:19px;white-space:nowrap }
+.sportAdmin .sb138 { align-content:flex-start;display:flex;flex-wrap:wrap;gap:10px;align-items:flex-start;overflow:clip;position:relative;flex-shrink:0;width:100% }

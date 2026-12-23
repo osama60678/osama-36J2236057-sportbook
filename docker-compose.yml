@@ -1,0 +1,16 @@
+services:
+  server:
+    build: ./server
+    container_name: mern-server
+    ports:
+      - "3003:3003"
+    env_file:
+      - ./server/.env
+
+  client:
+    build: ./client
+    container_name: mern-client
+    ports:
+      - "4000:80"
+    depends_on:
+      - server
