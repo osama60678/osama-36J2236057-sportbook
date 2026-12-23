@@ -43,7 +43,7 @@ const allowedOrigins = [
     'https://sportbook-client.onrender.com',
 
     // Your actual deployed frontend
-    'https://hafidh-16j2133-sportbook.onrender.com',
+    'https://osama-36j2236057-sportbook-client.onrender.com',
 
     process.env.CLIENT_ORIGIN?.trim()
 ].filter(Boolean);
