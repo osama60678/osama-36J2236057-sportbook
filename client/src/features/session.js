@@ -4,7 +4,7 @@ import { resetStatus } from "./UserSlice";
 // API configuration
 export const api = (
   import.meta.env.VITE_API_URL ||
-  "https://sportbook-server.onrender.com/api"
+  "https://hafidh-16j2133-sportbook-server.onrender.com/api"
 ).replace(/\/$/, "");
 
 let token;
